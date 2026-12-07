@@ -5,10 +5,10 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def inorderTraversal(self, root: Optional[TreeNode]) -> List[int]:
+    def inorderTraversal(self, root: TreeNode | None) -> list[int]:
         arr=[]
         def dfs(root):
-            if root == None:
+            if root is None:
                 return
             dfs(root.left)
             arr.append(root.val)
